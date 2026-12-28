@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A patient warmer that runs on a battery</title>
+<meta name="description" content="My senior capstone: a hospital warming unit that keeps working while the patient is being moved. In progress.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A patient warmer that runs on a battery">
+<meta property="og:description" content="My senior capstone: a hospital warming unit that keeps working while the patient is being moved. In progress.">
+<meta property="og:url" content="https://adrian-santos19.github.io/patient-warmer.html">
+<meta property="og:image" content="https://adrian-santos19.github.io/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://adrian-santos19.github.io/patient-warmer.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;0,800;1,400&display=swap">
+<style>
+body{margin:0;background:#fff}
+p{text-wrap:pretty}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:5px}a:hover{text-decoration-thickness:4px}
+.go{font-weight:700}
+.idea{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px 40px;align-items:center}
+@media(max-width:700px){.idea{grid-template-columns:minmax(0,1fr)}}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.tb{height:152px;background:#DDF0F3;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+@media(max-width:799px){.tri{grid-template-columns:1fr;gap:28px}.tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;align-items:center}.tb{height:150px;margin:0}}
+@media(max-width:540px){.tr{display:block}.tb{height:170px;margin-bottom:16px}}
+:root{--pivh:clamp(300px, 34vw, 450px)}
+@media(max-width:719px){:root{--pivh:56vw}}
+@media(max-width:540px){:root{--pivh:150vw}.pv{flex-direction:column}}
+.dk a{text-decoration-color:#FFC629}
+a:focus-visible,button:focus-visible{outline:3px solid #08303F;outline-offset:3px}
+.dk a:focus-visible,.dk button:focus-visible{outline-color:#FFC629}
+</style>
+</head>
+<body>
+<div style="font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #08303F; background: #fff; font-size: 18px; line-height: 1.55; overflow: hidden">
+
+  <section style="background: #0F5168; padding-bottom: clamp(36px, 4.4vw, 56px)">
+    <div class="dk" style="color: #fff"><header style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 28px; padding: 20px clamp(20px, 5.6vw, 72px) 0">
+      <a href="index.html" style="font-weight: 800; font-size: 20px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Adrian Santos</a>
+      <nav style="display: flex; flex-wrap: wrap; gap: 0 26px">
+        <a href="index.html#about" style="min-height: 44px; display: inline-flex; align-items: center">About me</a>
+        <a href="resume.html" style="min-height: 44px; display: inline-flex; align-items: center">Resume</a>
+        <a href="mailto:adrians0348@gmail.com" data-mail="nav" style="min-height: 44px; display: inline-flex; align-items: center">Email</a>
+        <a href="https://www.linkedin.com/in/adrian-santos19" style="min-height: 44px; display: inline-flex; align-items: center">LinkedIn</a>
+      </nav>
+    </header></div>
+    <div style="display: flex; flex-wrap: wrap; gap: 36px 56px; align-items: center; padding: clamp(28px, 4.4vw, 56px) 0 0 clamp(20px, 5.6vw, 72px)">
+      <div style="flex: 1 1 320px; min-width: 0; padding-right: 20px; color: #fff">
+        <h1 style="margin: 0; font-size: clamp(36px, 4.9vw, 62px); line-height: 1.06; letter-spacing: -0.015em; font-weight: 800; text-wrap: balance">A patient warmer that runs on a battery</h1>
+        <p style="margin: 24px 0 0; max-width: 31em">This is my senior capstone, and it's still in progress. We spent fall 2026 figuring out what to build. We build it in spring 2027.</p>
+        <p style="margin: 14px 0 0; max-width: 34em; max-width: 31em">There are six of us. I'm the team lead, and I handle simulation. Lakeland Regional Health is our sponsor.</p>
+      </div>
+      <div style="flex: 1.35 1 340px; min-width: 0; color: #fff"><img src="img/capcover.png" width="980" height="422" alt="SolidWorks model of a hospital warming unit from the front, the side and the back. It is an oval housing with a hook on top and a hose outlet at the bottom." style="display: block; width: 100%; height: auto;"><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45; padding-right: 20px">Our SolidWorks model of a 3M Bair Hugger 875, one of the units hospitals use now. It's our starting point.</p></div>
+    </div>
+  </section>
+
+  <section style="background: #FFFFFF; padding: 55px clamp(20px, 5.6vw, 72px)">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: center; justify-content: center">
+      <div style="flex: 1 1 340px; min-width: 0">
+        <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">The problem</h2>
+        <p style="margin: 14px 0 0; max-width: 34em">People get cold around surgery, and the goal is to keep them at 36°C or above. Hospitals do it with a unit that blows warm air through a hose into a gown or a blanket.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">Those units plug into the wall. When a patient gets moved to another room, the unit gets unplugged and the warm air can stop.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">We went to the hospital in October 2026 to see how the staff uses them and ask what gets in the way.</p>
+      </div>
+      <div style="flex: 1 1 340px; min-width: 0">
+        <h2 style="margin: 0; font-size: clamp(24px, 2.3vw, 29px); line-height: 1.18; font-weight: 800; text-wrap: balance">What ours has to do</h2>
+        <ul style="margin: 14px 0 0; padding: 0 0 0 1.1em; display: grid; gap: 10px; max-width: 32em">
+          <li>Keep warming for 60 minutes without being plugged in.</li>
+          <li>Fit the gowns and blankets the hospital already uses.</li>
+          <li>Shut down safely if something goes wrong.</li>
+          <li>Be small and light enough to go with the patient.</li>
+        </ul>
+        <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45; margin-top: 18px; max-width: 34em">The 60 minutes is our own target for now. The hospital still has to confirm it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #A9DAE1; padding: 55px clamp(20px, 5.6vw, 72px)">
+    <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">The five ideas</h2>
+    <p style="margin: 14px 0 0; max-width: 34em; max-width: 40em">We scored each one from 1 to 10 on eight things, like how portable it is, how safe it is and whether it fits what the hospital already has. The important ones counted more. A perfect score would be 590.</p>
+    <ul style="list-style: none; margin: 36px 0 0; padding: 0; display: grid; gap: 32px">
+      <li class="idea">
+        <div style="min-width: 0"><img src="img/capB.jpg" width="786" height="234" loading="lazy" alt="Pen sketch of a battery-powered box with a temperature display and an air hose going through an adapter to blankets and gowns the hospital already has" style="display: block; width: 100%; height: auto;"></div>
+        <div style="min-width: 0">
+          <h3 style="margin: 0; font-size: clamp(24px, 2.3vw, 29px); line-height: 1.18; font-weight: 800; text-wrap: balance">Battery-powered warm air</h3>
+          <div style="display: flex; align-items: center; gap: 14px; margin-top: 12px"><span aria-hidden="true" style="display: block; flex: 1 1 0; min-width: 0; height: 22px; background: #fff"><span style="display: block; width: 68.0%; height: 22px; background: #0F5168"></span></span><span style="flex: none; font-weight: 700">401</span></div>
+          <p style="margin: 10px 0 0; max-width: 34em">It blows warm air into the gowns and blankets the hospital already has. This is the one we picked.</p>
+        </div>
+      </li>
+      <li class="idea">
+        <div style="min-width: 0"><img src="img/capE.jpg" width="1526" height="476" loading="lazy" alt="Pencil sketch of air flowing past rows of heated pillars, and a hanging box with a hose" style="display: block; width: 100%; height: auto;"></div>
+        <div style="min-width: 0">
+          <h3 style="margin: 0; font-size: clamp(24px, 2.3vw, 29px); line-height: 1.18; font-weight: 800; text-wrap: balance">Warm air from heated pillars</h3>
+          <div style="display: flex; align-items: center; gap: 14px; margin-top: 12px"><span aria-hidden="true" style="display: block; flex: 1 1 0; min-width: 0; height: 22px; background: #fff"><span style="display: block; width: 61.2%; height: 22px; background: #0F5168"></span></span><span style="flex: none; font-weight: 700">361</span></div>
+          <p style="margin: 10px 0 0; max-width: 34em">Same idea, but the air heats up by flowing past a set of hot pillars.</p>
+        </div>
+      </li>
+      <li class="idea">
+        <div style="min-width: 0; max-width: 330px"><img src="img/capA.jpg" width="496" height="328" loading="lazy" alt="Pencil sketch of a box that hooks onto a stretcher and powers three heating pads" style="display: block; width: 100%; height: auto;"></div>
+        <div style="min-width: 0">
+          <h3 style="margin: 0; font-size: clamp(24px, 2.3vw, 29px); line-height: 1.18; font-weight: 800; text-wrap: balance">Heating pads</h3>
+          <div style="display: flex; align-items: center; gap: 14px; margin-top: 12px"><span aria-hidden="true" style="display: block; flex: 1 1 0; min-width: 0; height: 22px; background: #fff"><span style="display: block; width: 58.3%; height: 22px; background: #0F5168"></span></span><span style="flex: none; font-weight: 700">344</span></div>
+          <p style="margin: 10px 0 0; max-width: 34em">A box on the stretcher powers separate pads, so you only heat where you need to.</p>
+        </div>
+      </li>
+      <li class="idea">
+        <div style="min-width: 0"><img src="img/capD.jpg" width="686" height="216" loading="lazy" alt="Pencil sketch of a blanket with loops of tubing, and a pump with heating coils mounted on a bed" style="display: block; width: 100%; height: auto;"></div>
+        <div style="min-width: 0">
+          <h3 style="margin: 0; font-size: clamp(24px, 2.3vw, 29px); line-height: 1.18; font-weight: 800; text-wrap: balance">Warm fluid in a blanket</h3>
+          <div style="display: flex; align-items: center; gap: 14px; margin-top: 12px"><span aria-hidden="true" style="display: block; flex: 1 1 0; min-width: 0; height: 22px; background: #fff"><span style="display: block; width: 38.6%; height: 22px; background: #0F5168"></span></span><span style="flex: none; font-weight: 700">228</span></div>
+          <p style="margin: 10px 0 0; max-width: 34em">A pump pushes heated fluid through tubing in the blanket.</p>
+        </div>
+      </li>
+      <li class="idea">
+        <div style="min-width: 0"><img src="img/capC.jpg" width="440" height="127" loading="lazy" alt="Pen sketch of a battery box connected to a flat heated pad" style="display: block; width: 100%; height: auto;"></div>
+        <div style="min-width: 0">
+          <h3 style="margin: 0; font-size: clamp(24px, 2.3vw, 29px); line-height: 1.18; font-weight: 800; text-wrap: balance">Plasma-heated pad</h3>
+          <div style="display: flex; align-items: center; gap: 14px; margin-top: 12px"><span aria-hidden="true" style="display: block; flex: 1 1 0; min-width: 0; height: 22px; background: #fff"><span style="display: block; width: 37.5%; height: 22px; background: #0F5168"></span></span><span style="flex: none; font-weight: 700">221</span></div>
+          <p style="margin: 10px 0 0; max-width: 34em">A pad with sealed gas cells inside that heat up.</p>
+        </div>
+      </li>
+    </ul>
+    <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45; margin-top: 28px; max-width: 40em">These scores are our best judgment. We haven't tested anything yet.</p>
+  </section>
+
+  <section style="background: #FFFFFF; padding: 55px clamp(20px, 5.6vw, 72px)">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: center; justify-content: center">
+      <div style="flex: 1 1 340px; min-width: 0">
+        <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">How it should work</h2>
+        <p style="margin: 14px 0 0; max-width: 34em">It works like the units nurses already use, and it should fit the same gowns and blankets. That's a big part of why it won. We got our hands on one of theirs and modeled the outside in SolidWorks, to see how it hangs on a bed and where the hose comes out.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">The hard part is the battery. Heating air takes a lot of power, and a bigger battery makes it heavier to carry. We don't know yet if it can hold the heat for a full hour. That's the main thing we have to find out.</p>
+      </div>
+      <div style="flex: 1.15 1 340px; min-width: 0">
+        <ol style="list-style: none; margin: 0; padding: 0">
+          <li style="position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: stretch; padding-bottom: 14px">
+            <span style="position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; min-height: 58px; background: #0F5168; color: #fff; font-weight: 700">Power</span>
+            <span style="display: flex; align-items: center; padding: 8px 18px; background: #E9F5F7; line-height: 1.4">Wall power in the room. When you unplug it, the battery takes over.</span><span aria-hidden="true" style="position: absolute; left: 54px; bottom: 0; width: 4px; height: 14px; background: #0F5168"></span>
+          </li>
+          <li style="position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: stretch; padding-bottom: 14px">
+            <span style="position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; min-height: 58px; background: #0F5168; color: #fff; font-weight: 700">Fan</span>
+            <span style="display: flex; align-items: center; padding: 8px 18px; background: #E9F5F7; line-height: 1.4">Pulls in room air and pushes it through.</span><span aria-hidden="true" style="position: absolute; left: 54px; bottom: 0; width: 4px; height: 14px; background: #0F5168"></span>
+          </li>
+          <li style="position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: stretch; padding-bottom: 14px">
+            <span style="position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; min-height: 58px; background: #0F5168; color: #fff; font-weight: 700">Heater</span>
+            <span style="display: flex; align-items: center; padding: 8px 18px; background: #E9F5F7; line-height: 1.4">A ceramic heater warms the air up.</span><span aria-hidden="true" style="position: absolute; left: 54px; bottom: 0; width: 4px; height: 14px; background: #0F5168"></span>
+          </li>
+          <li style="position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: stretch; padding-bottom: 14px">
+            <span style="position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; min-height: 58px; background: #0F5168; color: #fff; font-weight: 700">Sensors</span>
+            <span style="display: flex; align-items: center; padding: 8px 18px; background: #E9F5F7; line-height: 1.4">Watch the temperature and shut the heat off if something goes wrong.</span><span aria-hidden="true" style="position: absolute; left: 54px; bottom: 0; width: 4px; height: 14px; background: #0F5168"></span>
+          </li>
+          <li style="position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: stretch">
+            <span style="position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; min-height: 58px; background: #0F5168; color: #fff; font-weight: 700">Hose</span>
+            <span style="display: flex; align-items: center; padding: 8px 18px; background: #E9F5F7; line-height: 1.4">Connects to the gown or blanket.</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #A9DAE1; padding: 55px clamp(20px, 5.6vw, 72px)">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-start; justify-content: center">
+      <div style="flex: 1 1 340px; min-width: 0">
+        <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">What's next</h2>
+        <ul style="list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 12px; max-width: 36em">
+          <li style="display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px"><span style="font-weight: 700">January</span><span>Finish the CAD and pick the parts.</span></li>
+          <li style="display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px"><span style="font-weight: 700">February</span><span>Test the heater, fan and battery on their own. Then put together the first full prototype.</span></li>
+          <li style="display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px"><span style="font-weight: 700">March</span><span>Fix what doesn't work, build a second one and test it.</span></li>
+          <li style="display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px"><span style="font-weight: 700">April</span><span>Final report and presentation.</span></li>
+        </ul>
+      </div>
+      <div style="flex: 1 1 340px; min-width: 0">
+        <p style="margin: 6px 0 0; max-width: 34em">All of the testing is on a bench, not on people. It's a class project, so it isn't meant to be used on patients.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">The team is Luke Meler, Mitchell Parrish, Bryan Keister, Abd El Rahman Sidky, Jeremiah Vennetti and me. Our advisor is Dr. Apurva Patel.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">I'll add the prototypes here as we build them.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="dk" style="background: #0F5168; color: #fff; padding: 48px clamp(20px, 5.6vw, 72px) 52px">
+    <a class="go" href="index.html" style="font-size: 22px; min-height: 44px; display: inline-flex; align-items: center">Back to the list</a>
+  </footer>
+</div>
+<script>
+(function () {
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-clip]').forEach(function (b) {
+    var img = document.getElementById(b.dataset.clip), on = img.src, off = img.dataset.still, play = true, what = b.dataset.what;
+    function set(p) { play = p; img.src = p ? on : off; b.textContent = p ? 'Stop' : 'Play'; b.setAttribute('aria-label', (p ? 'Stop ' : 'Play ') + what); }
+    b.addEventListener('click', function () { set(!play); });
+    if (still) set(false);
+  });
+  document.querySelectorAll('[data-mail]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (a.dataset.mail === 'nav') a.textContent = 'adrians0348@gmail.com';
+      if (navigator.clipboard) navigator.clipboard.writeText('adrians0348@gmail.com').then(function () {
+        var c = document.getElementById('copied'); if (c && a.dataset.mail === 'foot') c.hidden = false;
+      }, function () {});
+    });
+  });
+})();
+</script>
+</body>
+</html>

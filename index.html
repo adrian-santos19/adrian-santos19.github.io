@@ -22,6 +22,8 @@ body{margin:0;background:#fff}
 p{text-wrap:pretty}
 a{color:inherit;text-decoration-thickness:2px;text-underline-offset:5px}a:hover{text-decoration-thickness:4px}
 .go{font-weight:700}
+.idea{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px 40px;align-items:center}
+@media(max-width:700px){.idea{grid-template-columns:minmax(0,1fr)}}
 .tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.tb{height:152px;background:#DDF0F3;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
 @media(max-width:799px){.tri{grid-template-columns:1fr;gap:28px}.tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;align-items:center}.tb{height:150px;margin:0}}
 @media(max-width:540px){.tr{display:block}.tb{height:170px;margin-bottom:16px}}
@@ -56,6 +58,19 @@ a:focus-visible,button:focus-visible{outline:3px solid #08303F;outline-offset:3p
         <img src="img/hands.jpg" width="1500" height="1200" alt="Adrian fitting the tool dock onto the diver's swingarm at Johnson Space Center" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 22%;">
         <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45; padding-right: 20px">Me putting our tool dock on the diver's swingarm. Johnson Space Center, June 2026.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="dk" style="background: #0F5168; color: #fff; padding: 55px clamp(20px, 5.6vw, 72px)">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center; justify-content: center">
+      <div style="flex: 1 1 340px; min-width: 0">
+        <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">A patient warmer that runs on a battery</h2>
+        <p style="margin: 10px 0 0; font-weight: 700">In progress, finishing April 2027</p>
+        <p style="margin: 14px 0 0; max-width: 34em">This is my senior capstone. Hospitals keep surgery patients warm by blowing warm air into a gown or a blanket. The units plug into the wall, so the warm air can stop while someone is being moved.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">My team is designing one that goes with the patient. Lakeland Regional Health is our sponsor. I'm the team lead, and I handle simulation. We start building it this spring.</p>
+        <p style="margin: 14px 0 0; max-width: 34em"><a class="go" href="patient-warmer.html" style="min-height: 44px; display: inline-flex; align-items: center">See the five ideas we compared</a></p>
+      </div>
+      <div style="flex: 1.35 1 340px; min-width: 0"><img src="img/capcover.png" width="980" height="422" loading="lazy" alt="SolidWorks model of a hospital warming unit from the front, the side and the back. It is an oval housing with a hook on top and a hose outlet at the bottom." style="display: block; width: 100%; height: auto;"><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45">Our SolidWorks model of a unit hospitals use now. It's our starting point.</p></div>
     </div>
   </section>
 
