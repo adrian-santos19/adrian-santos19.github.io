@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume, Adrian Santos</title>
+<meta name="description" content="Mechanical engineering, Florida Polytechnic University.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Resume, Adrian Santos">
+<meta property="og:description" content="Mechanical engineering, Florida Polytechnic University.">
+<meta property="og:url" content="https://adrians0348-ctrl.github.io/resume.html">
+<meta property="og:image" content="https://adrians0348-ctrl.github.io/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://adrians0348-ctrl.github.io/resume.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;0,800;1,400&display=swap">
+<style>
+body{margin:0;background:#fff}
+p{text-wrap:pretty}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:5px}a:hover{text-decoration-thickness:4px}
+.go{font-weight:700}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.tb{height:152px;background:#DDF0F3;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+@media(max-width:799px){.tri{grid-template-columns:1fr;gap:28px}.tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;align-items:center}.tb{height:150px;margin:0}}
+@media(max-width:540px){.tr{display:block}.tb{height:170px;margin-bottom:16px}}
+:root{--pivh:clamp(300px, 34vw, 450px)}
+@media(max-width:719px){:root{--pivh:56vw}}
+@media(max-width:540px){:root{--pivh:150vw}.pv{flex-direction:column}}
+.dk a{text-decoration-color:#FFC629}
+a:focus-visible,button:focus-visible{outline:3px solid #08303F;outline-offset:3px}
+.dk a:focus-visible,.dk button:focus-visible{outline-color:#FFC629}
+.swipe{display:none}@media(max-width:700px){.swipe{display:block}}</style>
+</head>
+<body>
+<div style="font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #08303F; background: #fff; font-size: 18px; line-height: 1.55; overflow: hidden">
+
+  <section style="background: #A9DAE1; padding-bottom: 55px">
+    <header style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 28px; padding: 20px clamp(20px, 5.6vw, 72px) 0">
+      <a href="index.html" style="font-weight: 800; font-size: 20px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Adrian Santos</a>
+      <nav style="display: flex; flex-wrap: wrap; gap: 0 26px">
+        <a href="index.html#about" style="min-height: 44px; display: inline-flex; align-items: center">About me</a>
+        <a href="resume.html" style="min-height: 44px; display: inline-flex; align-items: center">Resume</a>
+        <a href="mailto:adrians0348@gmail.com" data-mail="nav" style="min-height: 44px; display: inline-flex; align-items: center">Email</a>
+        <a href="https://www.linkedin.com/in/adrian-santos19" style="min-height: 44px; display: inline-flex; align-items: center">LinkedIn</a>
+      </nav>
+    </header>
+    <div style="padding: clamp(28px, 3.4vw, 44px) clamp(20px, 5.6vw, 72px) 0">
+      <h1 style="margin: 0; font-size: clamp(36px, 4.9vw, 62px); line-height: 1.06; letter-spacing: -0.015em; font-weight: 800; text-wrap: balance">Resume</h1>
+      <p style="margin: 12px 0 0"><a class="go" href="Adrian-Santos-Resume.pdf" download>Download the PDF</a></p>
+      <p class="swipe" style="margin: 12px 0 0; font-size: 15px">Swipe sideways to read it.</p>
+      <div tabindex="0" role="region" aria-label="Resume" style="overflow-x: auto; margin: 28px auto 0; max-width: 980px; background: #fff">
+        <div style="min-width: 660px"><img src="img/resume.png" width="2125" height="2663" alt="Resume of Adrian Santos. Mechanical Engineering at Florida Polytechnic University, 08/2023 to 05/2027, GPA 3.46. Skills include ANSYS, SolidWorks (CSWA), Onshape and MATLAB. Projects: team lead for the NASA Micro-g NExT Design Challenge. Experience: Fluid and Structure Research Assistant, Finite Element Analysis Assistant and Teaching Assistant." style="display: block; width: 100%; height: auto;"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="dk" style="background: #0F5168; color: #fff; padding: 48px clamp(20px, 5.6vw, 72px) 52px">
+    <a class="go" href="index.html" style="font-size: 22px; min-height: 44px; display: inline-flex; align-items: center">Back to the list</a>
+  </footer>
+</div>
+<script>
+(function () {
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-clip]').forEach(function (b) {
+    var img = document.getElementById(b.dataset.clip), on = img.src, off = img.dataset.still, play = true, what = b.dataset.what;
+    function set(p) { play = p; img.src = p ? on : off; b.textContent = p ? 'Stop' : 'Play'; b.setAttribute('aria-label', (p ? 'Stop ' : 'Play ') + what); }
+    b.addEventListener('click', function () { set(!play); });
+    if (still) set(false);
+  });
+  document.querySelectorAll('[data-mail]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (a.dataset.mail === 'nav') a.textContent = 'adrians0348@gmail.com';
+      if (navigator.clipboard) navigator.clipboard.writeText('adrians0348@gmail.com').then(function () {
+        var c = document.getElementById('copied'); if (c && a.dataset.mail === 'foot') c.hidden = false;
+      }, function () {});
+    });
+  });
+})();
+</script>
+</body>
+</html>

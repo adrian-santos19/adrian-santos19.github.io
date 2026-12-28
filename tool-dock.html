@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The tool dock we built for NASA</title>
+<meta name="description" content="How our team&#x27;s dock for the NASA Micro-g NExT challenge works, and how it broke.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The tool dock we built for NASA">
+<meta property="og:description" content="How our team&#x27;s dock for the NASA Micro-g NExT challenge works, and how it broke.">
+<meta property="og:url" content="https://adrians0348-ctrl.github.io/tool-dock.html">
+<meta property="og:image" content="https://adrians0348-ctrl.github.io/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://adrians0348-ctrl.github.io/tool-dock.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;0,800;1,400&display=swap">
+<style>
+body{margin:0;background:#fff}
+p{text-wrap:pretty}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:5px}a:hover{text-decoration-thickness:4px}
+.go{font-weight:700}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.tb{height:152px;background:#DDF0F3;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+@media(max-width:799px){.tri{grid-template-columns:1fr;gap:28px}.tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;align-items:center}.tb{height:150px;margin:0}}
+@media(max-width:540px){.tr{display:block}.tb{height:170px;margin-bottom:16px}}
+:root{--pivh:clamp(300px, 34vw, 450px)}
+@media(max-width:719px){:root{--pivh:56vw}}
+@media(max-width:540px){:root{--pivh:150vw}.pv{flex-direction:column}}
+.dk a{text-decoration-color:#FFC629}
+a:focus-visible,button:focus-visible{outline:3px solid #08303F;outline-offset:3px}
+.dk a:focus-visible,.dk button:focus-visible{outline-color:#FFC629}
+</style>
+</head>
+<body>
+<div style="font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #08303F; background: #fff; font-size: 18px; line-height: 1.55; overflow: hidden">
+
+  <section style="background: #A9DAE1; padding-bottom: clamp(28px, 3vw, 40px)">
+    <header style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 28px; padding: 20px clamp(20px, 5.6vw, 72px) 0">
+      <a href="index.html" style="font-weight: 800; font-size: 20px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Adrian Santos</a>
+      <nav style="display: flex; flex-wrap: wrap; gap: 0 26px">
+        <a href="index.html#about" style="min-height: 44px; display: inline-flex; align-items: center">About me</a>
+        <a href="resume.html" style="min-height: 44px; display: inline-flex; align-items: center">Resume</a>
+        <a href="mailto:adrians0348@gmail.com" data-mail="nav" style="min-height: 44px; display: inline-flex; align-items: center">Email</a>
+        <a href="https://www.linkedin.com/in/adrian-santos19" style="min-height: 44px; display: inline-flex; align-items: center">LinkedIn</a>
+      </nav>
+    </header>
+    <div style="display: flex; flex-wrap: wrap; gap: 36px 56px; align-items: flex-start; padding: clamp(28px, 4.4vw, 56px) 0 0 clamp(20px, 5.6vw, 72px)">
+      <div style="flex: 1 1 320px; min-width: 0; padding-right: 20px">
+        <h1 style="margin: 0; font-size: clamp(36px, 4.9vw, 62px); line-height: 1.06; letter-spacing: -0.015em; font-weight: 800; text-wrap: balance">The tool dock we built for NASA</h1>
+        <p style="margin: 24px 0 0; max-width: 31em">It was for the <span style="white-space: nowrap">Micro-g NExT</span> challenge. Astronauts carry their tools on a swingarm at the hip. With the dock NASA uses now, you have to work a button or a latch before the tool will go in, and that gets hard a few hours into a spacewalk when your body is at a weird angle. We built one you just push the tool into.</p>
+      </div>
+      <div style="flex: 1.35 1 340px; min-width: 0">
+        <img src="img/close.jpg" width="1200" height="900" alt="Close-up of the tool dock on the swingarm, with a large white stand-in for the pistol grip tool attached to it" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 40%;">
+        <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45; padding-right: 20px">The dock is the small piece with the yellow tab. The big white part stands in for the pistol grip tool.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #FFFFFF; padding: 55px clamp(20px, 5.6vw, 72px)">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: center; justify-content: center">
+      <div style="flex: 1 1 340px; min-width: 0">
+        <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">How it works</h2>
+        <p style="margin: 14px 0 0; max-width: 34em">There are two parts. The probe bolts to the tool, and the receptacle sits on the swingarm.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">The probe has a twisted thread on it, but you never turn it. When you push down, a cylinder inside the receptacle spins and lets the thread slide in. At the bottom, the ball on the end snaps into a clip, the same kind that holds cabinet doors shut. Then a lid locks over the top.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">To get the tool back out you have to undo both. If one of them fails, the other one is still holding your tool.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">It's 3D printed in PETG and weighs 141 grams. NASA's limit was a 5 inch cube. Ours is 4.991 inches tall.</p>
+      </div>
+      <div style="flex: 1 1 340px; min-width: 0; display: flex; gap: 20px; align-items: flex-end">
+        <div style="flex: 1 1 0; min-width: 0"><img src="img/final.png" width="521" height="530" loading="lazy" alt="3D model of the final dock: a gray cylinder with a flat lid, a yellow switch and a yellow lip" style="display: block; width: 100%; height: auto;"><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45">Closed.</p></div>
+        <div style="flex: 1 1 0; min-width: 0"><img src="img/exploded.jpg" width="500" height="568" loading="lazy" alt="3D model of the dock taken apart: lid, probe, bearing housing, clip housing and spacer" style="display: block; width: 100%; height: auto;"><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45">Taken apart. The red piece is the probe.</p></div>
+      </div>
+    </div>
+    <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance; margin-top: 55px">It didn't start out like that</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 28px 20px; align-items: flex-end; justify-content: center; margin-top: 28px">
+      <div style="flex: 4 1 540px; min-width: 0; display: flex; flex-wrap: wrap; gap: 28px 20px; align-items: flex-end">
+      <div style="flex: 1 1 260px; min-width: 0; max-width: 640px"><img src="img/board.jpg" width="860" height="570" loading="lazy" alt="A whiteboard covered in a hand-drawn mind map" style="display: block; width: 100%; height: auto;"><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45">We started with more than 50 ways to connect two things. Anything that couldn't work in space or underwater, like magnets, got cut first.</p></div>
+      <div style="flex: 1 1 260px; min-width: 0; max-width: 640px"><img src="img/proposal.png" width="654" height="396" loading="lazy" alt="Labeled 3D model of the first design: a see-through cylinder with a bearing and springs, next to a thin threaded probe" style="display: block; width: 100%; height: auto;"><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45">What we proposed to NASA. When we printed it, the thread was too flat to spin anything and the prongs at the bottom were too flexible.</p></div>
+      </div>
+      <div style="flex: 2.2 1 300px; min-width: 0; max-width: 560px; display: flex; gap: 20px; align-items: flex-start">
+      <div style="flex: .669 1 0; min-width: 0"><img src="img/first.jpg" width="339" height="507" loading="lazy" alt="A white 3D-printed housing with a gold plate on top and a black side latch" style="display: block; width: 100%; height: auto;"><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45">New thread, and a cabinet clip instead of prongs. This one worked, but it was 5.87 inches tall.</p></div>
+      <div style="flex: .808 1 0; min-width: 0"><img src="img/lid.jpg" width="357" height="442" loading="lazy" alt="A yellow and red 3D-printed prototype with a lid on top" style="display: block; width: 100%; height: auto;"><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45">The side latch was awkward to use, so it turned into a lid.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #A9DAE1; padding: 55px clamp(20px, 5.6vw, 72px)">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center; justify-content: center">
+      <div style="flex: 1 1 340px; min-width: 0">
+        <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">What I did</h2>
+        <p style="margin: 14px 0 0; max-width: 34em">I was the team lead. Once NASA accepted our proposal, my job was to get us to a real prototype: keeping the design inside the safety and mission requirements, and keeping everyone on schedule so it was finished before test week.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">In Houston I put the dock on the diver's swingarm, and from the control room I directed the test and collected his feedback.</p>
+      </div>
+      <div style="flex: 1.1 1 340px; min-width: 0"><img src="img/explain.jpg" width="1500" height="990" loading="lazy" alt="Explaining the dock in front of a poster to a small group, including someone in a blue NASA flight jacket" style="display: block; width: 100%; height: auto;"><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45">Explaining the dock during test week.</p></div>
+    </div>
+  </section>
+
+  <section style="background: #FFFFFF; display: flex; flex-wrap: wrap">
+    <div style="flex: 1.35 1 340px; min-width: 0; min-height: clamp(300px, 41vw, 530px); position: relative"><img src="img/pooltest.jpg" width="1500" height="1089" loading="lazy" alt="A hand underwater in a swimming pool pushing the white stand-in tool onto the dock, which sits on a yellow arm" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div>
+    <div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; align-self: center; padding: 38px clamp(20px, 5.6vw, 72px) 40px clamp(20px, 3.8vw, 48px)">
+      <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">Our own pool test</h2>
+      <p style="margin: 14px 0 0; max-width: 34em">Before Houston we ran the whole test plan ourselves, underwater, to find out what would go wrong. The ball on the end of the probe broke. That was the weak spot, and we knew it going in.</p>
+    </div>
+  </section>
+
+  <div><img src="img/screens.jpg" width="2000" height="1333" loading="lazy" alt="Five people in team shirts at control room desks, with a suited diver on the big screens above the pool" style="display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 30%;"></div>
+
+  <section class="dk" style="background: #0F5168; color: #fff; padding: 14px clamp(20px, 5.6vw, 72px) 55px">
+    <p style="margin: 0; font-size: 15px; line-height: 1.45">The control room at the Neutral Buoyancy Lab. That's the diver on the screens.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: center; padding-top: 48px">
+      <div style="flex: 1.3 1 340px; min-width: 0">
+        <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">Test day</h2>
+        <p style="margin: 14px 0 0; max-width: 34em">While we were getting ready, two of our probes got dropped and both snapped right at the ball. We had one left.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">It held. The diver put the tool in and took it out three times in each of three arm positions. We talked him through the first one and he did the rest on his own. The only hiccup was the switch on the lid, which he tried to push the wrong way at first. He scored how comfortable it was from 1 to 10, and every position got a 7 or higher.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">For the second test we asked him to try to break it. He couldn't break the latch at full strength. Then he pulled up on the tool, harder and harder, until the probe snapped at the ball.</p>
+      </div>
+      <div style="flex: 1 1 300px; min-width: 0; max-width: 480px"><img src="img/diver.jpg" width="512" height="455" loading="lazy" alt="A suited diver underwater holding the tool with the dock and a board that says Florida Poly, Silver Eclipse" style="display: block; width: 100%; height: auto;"><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.45">The diver with our dock, right before the test.</p></div>
+    </div>
+  </section>
+
+  <section style="background: #FFFFFF; padding: 55px clamp(20px, 5.6vw, 72px)">
+    <div style="display: flex; flex-wrap: wrap; gap: 28px 64px; align-items: center; justify-content: center">
+      <div style="flex: 0 1 270px; min-width: 180px"><img src="img/stress.jpg" width="310" height="380" loading="lazy" alt="Stress plot of the probe, blue nearly everywhere and yellow to red on the arm next to the mounting plate" style="display: block; width: 100%; height: auto;"></div>
+      <div style="flex: 1 1 340px; min-width: 0">
+        <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">What I'd change</h2>
+        <p style="margin: 14px 0 0; max-width: 34em">The ball on the end of the probe. It broke because of the direction we printed it in and how thin it was, so I'd turn the print and make that part thicker.</p>
+        <p style="margin: 14px 0 0; max-width: 34em">NASA wanted a safety factor of 2, and we passed that in a load test. We still made the latch stronger afterward. The picture is the stress on the probe under load.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #A9DAE1; display: flex; flex-wrap: wrap">
+    <div style="flex: 1.35 1 340px; min-width: 0; min-height: clamp(300px, 41vw, 530px); position: relative"><img src="img/teamdock.jpg" width="1500" height="1011" loading="lazy" alt="Five members of Silver Eclipse smiling, one holding out the small white tool dock" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%"></div>
+    <div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; align-self: center; padding: 38px clamp(20px, 5.6vw, 72px) 40px clamp(20px, 3.8vw, 48px)">
+      <div style="width: 116px; margin-bottom: 20px"><img src="img/logo.jpg" width="257" height="257" loading="lazy" alt="Silver Eclipse team logo" style="display: block; width: 100%; height: auto; border-radius: 50%;"></div>
+      <h2 style="margin: 0; font-size: clamp(29px, 3.2vw, 41px); line-height: 1.12; letter-spacing: -0.01em; font-weight: 800; text-wrap: balance">Silver Eclipse</h2>
+      <p style="margin: 14px 0 0; max-width: 34em">Isabella Duran (testing and validation), Cole Rhodes (research and development), William Roche (prototyping and integration), Reynaldo Smearman (CAD and design) and me. Dr. Alexander Murphy and Dr. Apurva Patel were our faculty advisors.</p>
+      <p style="margin: 14px 0 0; max-width: 34em"><a class="go" href="https://floridapoly.edu/news/080726-nasa-tests-florida-poly-student-designed-tool-to-improve-spacewalks/">Florida Poly wrote about us in August 2026</a></p>
+    </div>
+  </section>
+
+  <footer class="dk" style="background: #0F5168; color: #fff; padding: 48px clamp(20px, 5.6vw, 72px) 52px">
+    <a class="go" href="index.html" style="font-size: 22px; min-height: 44px; display: inline-flex; align-items: center">Back to the list</a><p style="margin: 20px 0 0; font-size: 15px">Johnson Space Center photos are by NASA, and NASA doesn't endorse this site. Everything else is ours.</p>
+  </footer>
+</div>
+<script>
+(function () {
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-clip]').forEach(function (b) {
+    var img = document.getElementById(b.dataset.clip), on = img.src, off = img.dataset.still, play = true, what = b.dataset.what;
+    function set(p) { play = p; img.src = p ? on : off; b.textContent = p ? 'Stop' : 'Play'; b.setAttribute('aria-label', (p ? 'Stop ' : 'Play ') + what); }
+    b.addEventListener('click', function () { set(!play); });
+    if (still) set(false);
+  });
+  document.querySelectorAll('[data-mail]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (a.dataset.mail === 'nav') a.textContent = 'adrians0348@gmail.com';
+      if (navigator.clipboard) navigator.clipboard.writeText('adrians0348@gmail.com').then(function () {
+        var c = document.getElementById('copied'); if (c && a.dataset.mail === 'foot') c.hidden = false;
+      }, function () {});
+    });
+  });
+})();
+</script>
+</body>
+</html>
